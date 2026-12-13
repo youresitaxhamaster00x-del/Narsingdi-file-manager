@@ -1,0 +1,6 @@
+{
+  "name": "Narsingdi File Manager",
+  "description": "A complete native Android File Manager with bilingual Bengali and English support, Red & White Material 3 design, Storage Analyzer, Safe Cleaner, Recycle Bin, Notes, and social shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
